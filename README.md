@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/OmWanale/dsa-journey/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/OmWanale/dsa-journey/tree/master/0035-search-insert-position) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/OmWanale/dsa-journey/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
@@ -51,4 +52,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/OmWanale/dsa-journey/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/OmWanale/dsa-journey/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->

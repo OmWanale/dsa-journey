@@ -29,12 +29,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/OmWanale/dsa-journey/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/OmWanale/dsa-journey/tree/master/0066-plus-one) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/OmWanale/dsa-journey/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/OmWanale/dsa-journey/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/OmWanale/dsa-journey/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/OmWanale/dsa-journey/tree/master/0066-plus-one) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/OmWanale/dsa-journey/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |

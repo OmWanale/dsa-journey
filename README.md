@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/OmWanale/dsa-journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [3894-traffic-signal-color](https://github.com/OmWanale/dsa-journey/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/OmWanale/dsa-journey/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/OmWanale/dsa-journey/tree/master/0066-plus-one) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/OmWanale/dsa-journey/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3894-traffic-signal-color](https://github.com/OmWanale/dsa-journey/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -58,4 +60,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/OmWanale/dsa-journey/tree/master/0035-search-insert-position) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/OmWanale/dsa-journey/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->

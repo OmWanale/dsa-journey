@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers 
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/OmWanale/dsa-journey/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/OmWanale/dsa-journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/OmWanale/dsa-journey/tree/master/0088-merge-sorted-array) |
 ## String
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/OmWanale/dsa-journey/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/OmWanale/dsa-journey/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/OmWanale/dsa-journey/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/OmWanale/dsa-journey/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/OmWanale/dsa-journey/tree/master/0088-merge-sorted-array) |
@@ -70,4 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/OmWanale/dsa-journey/tree/master/0088-merge-sorted-array) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/OmWanale/dsa-journey/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
